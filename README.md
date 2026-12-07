@@ -9,7 +9,6 @@ Full-stack & blockchain developer from Tamil Nadu, India. I build mobile apps an
 ![Public repos](https://img.shields.io/badge/dynamic/json?url=https://api.github.com/users/web3anand&query=$.public_repos&label=Repos&style=for-the-badge&logo=github)
 ![Following](https://img.shields.io/badge/dynamic/json?url=https://api.github.com/users/web3anand&query=$.following&label=Following&style=for-the-badge&logo=github)
 
-[![Stats](https://github-readme-stats.vercel.app/api?username=web3anand&show_icons=true&theme=tokyonight&hide_border=true&count_private=true)](https://github.com/web3anand)
 
 ## What I work with
 
